@@ -1,0 +1,5 @@
+@baseUrl = https://localhost:7203
+
+### Seznam lekcí
+GET {{baseUrl}}/api/lessons
+Accept: application/json
