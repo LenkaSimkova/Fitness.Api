@@ -1,5 +1,13 @@
 @baseUrl = https://localhost:7203
 
-### Seznam lekcí
+### Seznam lekci - 200 OK
 GET {{baseUrl}}/api/lessons
+Accept: application/json
+
+### Existujici lekce - 200 OK
+GET {{baseUrl}}/api/lessons/1
+Accept: application/json
+
+### Neexistujici lekce - 404 Not Found
+GET {{baseUrl}}/api/lessons/999
 Accept: application/json

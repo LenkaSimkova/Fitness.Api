@@ -46,4 +46,18 @@ public class LessonsController : ControllerBase
     {
         return Ok(Lessons);
     }
+    [HttpGet("{id:int}")]
+    [ProducesResponseType(StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public ActionResult<Lesson> GetLesson(int id)
+    {
+        Lesson? lesson = Lessons.Find(lesson => lesson.Id == id);
+
+        if (lesson == null)
+        {
+            return NotFound();
+        }
+
+        return Ok(lesson);
+    }
 }

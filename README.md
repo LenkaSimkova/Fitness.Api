@@ -1,7 +1,7 @@
 # Fitness.Api
 
-Rozpracované API pro fitness centrum FitZone. Endpoint `GET /api/lessons` vrací tři lekce uložené přímo v controlleru.
+API pro fitness centrum FitZone. Obsahuje seznam tri lekci a detail lekce podle ID.
 
-Otevři `Fitness.Api.csproj` ve Visual Studiu s .NET 10 a spusť profil **https**. Otevře se Scalar. Požadavek na seznam lekcí je v souboru `Fitness.Api.http`.
+Otevri `Fitness.Api.csproj` ve Visual Studiu s .NET 10 a spust profil **https**. Otevre se Scalar na https://localhost:7203/scalar.
 
-Zbývá doplnit detail lekce podle ID a odpověď 404 pro neexistující ID.
+Pozadavky jsou v souboru `Fitness.Api.http`. Seznam a existujici ID vraci 200, neexistujici ID vraci 404.
